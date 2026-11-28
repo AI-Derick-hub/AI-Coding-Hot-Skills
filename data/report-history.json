@@ -1,5 +1,41 @@
 [
   {
+    "run_at": "2026-11-29T07:34:24+08:00",
+    "run_date": "2026-11-29",
+    "total_skills": 106,
+    "new_today": 2,
+    "updated_today": 99,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "asdfasdfasdfdsa/bnjd",
+        "name": "bnjd",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4767,
+        "source": "https://github.com/asdfasdfasdfdsa/bnjd",
+        "download": "https://github.com/asdfasdfasdfdsa/bnjd/archive/refs/heads/main.zip",
+        "link": "https://github.com/asdfasdfasdfdsa/bnjd",
+        "install_command": "git clone https://github.com/asdfasdfasdfdsa/bnjd.git",
+        "reason": "Public stars: 4,767, which meets the 2,000-star bar. 12 new stars in the last 7 days, 58 new stars in the last 30 days (counted through 2026-11-28). Summary: Curated list of Agent Skills centered on people, relationships, commemorative scenes, and…"
+      },
+      {
+        "id": "deadinternetstudios/100x-engineer-skill",
+        "name": "100x-engineer-skill",
+        "categories": [
+          "Development"
+        ],
+        "stars": 1756,
+        "source": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "download": "https://github.com/DeadInternetStudios/100x-engineer-skill/archive/refs/heads/main.zip",
+        "link": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "install_command": "git clone https://github.com/DeadInternetStudios/100x-engineer-skill.git",
+        "reason": "Current stars: 1,756, below 2,000, but 1,755 new stars in the last 7 days, 1,755 new stars in the last 30 days (counted through 2026-11-28), which meets the fast-growth bar. Summary: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, pr…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-11-28T07:44:46+08:00",
     "run_date": "2026-11-28",
     "total_skills": 104,
