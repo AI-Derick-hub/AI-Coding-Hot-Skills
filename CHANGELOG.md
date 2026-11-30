@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-01
+
+- Run time (Asia/Shanghai): 2026-12-01T07:53:52+08:00
+- Total skills: 109
+- New today: 0
+- Updated today: 105
+- Removed today: 0
+
+No new skills.
+
 ## 2026-11-30
 
 - Run time (Asia/Shanghai): 2026-11-30T07:38:29+08:00
