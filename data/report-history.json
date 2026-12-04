@@ -1,5 +1,28 @@
 [
   {
+    "run_at": "2026-12-05T07:48:51+08:00",
+    "run_date": "2026-12-05",
+    "total_skills": 116,
+    "new_today": 1,
+    "updated_today": 113,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "sdtgrthndndnndnfjfetjst/dfhy",
+        "name": "dfhy",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4773,
+        "source": "https://github.com/sdtgrthndndnndnfjfetjst/dfhy",
+        "download": "https://github.com/sdtgrthndndnndnfjfetjst/dfhy/archive/refs/heads/main.zip",
+        "link": "https://github.com/sdtgrthndndnndnfjfetjst/dfhy",
+        "install_command": "git clone https://github.com/sdtgrthndndnndnfjfetjst/dfhy.git",
+        "reason": "Public stars: 4,773, which meets the 2,000-star bar. 10 new stars in the last 7 days, 52 new stars in the last 30 days (counted through 2026-12-05). Summary: Curated list of Agent Skills centered on people, relationships, commemorative scenes, and…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-04T09:01:07+08:00",
     "run_date": "2026-12-04",
     "total_skills": 115,
