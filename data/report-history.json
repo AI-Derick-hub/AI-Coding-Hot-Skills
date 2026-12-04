@@ -1,5 +1,28 @@
 [
   {
+    "run_at": "2026-12-04T09:01:07+08:00",
+    "run_date": "2026-12-04",
+    "total_skills": 115,
+    "new_today": 1,
+    "updated_today": 110,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "arferferferfer/asfaf",
+        "name": "asfaf",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4772,
+        "source": "https://github.com/arferferferfer/asfaf",
+        "download": "https://github.com/arferferferfer/asfaf/archive/refs/heads/main.zip",
+        "link": "https://github.com/arferferferfer/asfaf",
+        "install_command": "git clone https://github.com/arferferferfer/asfaf.git",
+        "reason": "Public stars: 4,772, which meets the 2,000-star bar. 9 new stars in the last 7 days, 51 new stars in the last 30 days (counted through 2026-12-05). Summary: Curated list of Agent Skills centered on people, relationships, commemorative scenes, and…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-03T08:50:31+08:00",
     "run_date": "2026-12-03",
     "total_skills": 114,
