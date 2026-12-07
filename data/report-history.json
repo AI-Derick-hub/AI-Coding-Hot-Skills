@@ -1,5 +1,28 @@
 [
   {
+    "run_at": "2026-12-08T07:51:06+08:00",
+    "run_date": "2026-12-08",
+    "total_skills": 119,
+    "new_today": 1,
+    "updated_today": 114,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "fasfasfsfsafggswrgt/fasf",
+        "name": "fasf",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4774,
+        "source": "https://github.com/fasfasfsfsafggswrgt/fasf",
+        "download": "https://github.com/fasfasfsfsafggswrgt/fasf/archive/refs/heads/main.zip",
+        "link": "https://github.com/fasfasfsfsafggswrgt/fasf",
+        "install_command": "git clone https://github.com/fasfasfsfsafggswrgt/fasf.git",
+        "reason": "Public stars: 4,774, which meets the 2,000-star bar. 6 new stars in the last 7 days, 46 new stars in the last 30 days (counted through 2026-12-12). Summary: Curated list of Agent Skills centered on people, relationships, commemorative scenes, and…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-07T07:37:05+08:00",
     "run_date": "2026-12-07",
     "total_skills": 118,
