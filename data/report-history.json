@@ -1,5 +1,41 @@
 [
   {
+    "run_at": "2026-12-09T07:52:26+08:00",
+    "run_date": "2026-12-09",
+    "total_skills": 121,
+    "new_today": 2,
+    "updated_today": 115,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "sfthtdy/sh8sh",
+        "name": "sh8sh",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4774,
+        "source": "https://github.com/sfthtdy/sh8sh",
+        "download": "https://github.com/sfthtdy/sh8sh/archive/refs/heads/main.zip",
+        "link": "https://github.com/sfthtdy/sh8sh",
+        "install_command": "git clone https://github.com/sfthtdy/sh8sh.git",
+        "reason": "Public stars: 4,774, which meets the 2,000-star bar. 4 new stars in the last 7 days, 40 new stars in the last 30 days (counted through 2026-12-12). Summary: Curated list of Agent Skills centered on people, relationships, commemorative scenes, and…"
+      },
+      {
+        "id": "andrew-babo/muse4ai",
+        "name": "muse4ai",
+        "categories": [
+          "Requirements"
+        ],
+        "stars": 1931,
+        "source": "https://github.com/andrew-babo/muse4ai",
+        "download": "https://github.com/andrew-babo/muse4ai/archive/refs/heads/main.zip",
+        "link": "https://github.com/andrew-babo/muse4ai",
+        "install_command": "git clone https://github.com/andrew-babo/muse4ai.git",
+        "reason": "Current stars: 1,931, below 2,000, but 1,094 new stars in the last 7 days, 1,830 new stars in the last 30 days (counted through 2026-12-12), which meets the fast-growth bar. Summary: Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (ide…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-08T07:51:06+08:00",
     "run_date": "2026-12-08",
     "total_skills": 119,
