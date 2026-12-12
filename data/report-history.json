@@ -1,5 +1,28 @@
 [
   {
+    "run_at": "2026-12-12T07:57:39+08:00",
+    "run_date": "2026-12-12",
+    "total_skills": 109,
+    "new_today": 1,
+    "updated_today": 105,
+    "removed_today": 15,
+    "new_items": [
+      {
+        "id": "mcncarl/yichen-skills",
+        "name": "yichen-skills",
+        "categories": [
+          "Development"
+        ],
+        "stars": 5523,
+        "source": "https://github.com/mcncarl/yichen-skills",
+        "download": "https://github.com/mcncarl/yichen-skills/archive/refs/heads/main.zip",
+        "link": "https://github.com/mcncarl/yichen-skills",
+        "install_command": "git clone https://github.com/mcncarl/yichen-skills.git",
+        "reason": "Public stars: 5,523, which meets the 2,000-star bar. 36 new stars in the last 7 days, 284 new stars in the last 30 days (counted through 2026-12-12). Summary: Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & W…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-11T08:00:45+08:00",
     "run_date": "2026-12-11",
     "total_skills": 123,
