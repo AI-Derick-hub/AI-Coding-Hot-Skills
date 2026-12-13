@@ -1,5 +1,43 @@
 [
   {
+    "run_at": "2026-12-14T07:53:52+08:00",
+    "run_date": "2026-12-14",
+    "total_skills": 110,
+    "new_today": 2,
+    "updated_today": 106,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "voltagent/claude-code-skills",
+        "name": "claude-code-skills",
+        "categories": [
+          "Development",
+          "Testing",
+          "Generate PPT"
+        ],
+        "stars": 38065,
+        "source": "https://github.com/VoltAgent/claude-code-skills",
+        "download": "https://github.com/VoltAgent/claude-code-skills/archive/refs/heads/main.zip",
+        "link": "https://github.com/VoltAgent/claude-code-skills",
+        "install_command": "git clone https://github.com/VoltAgent/claude-code-skills.git",
+        "reason": "Public stars: 38,065, which meets the 2,000-star bar. 221 new stars in the last 7 days, 997 new stars in the last 30 days (counted through 2026-12-19). Summary: Claude Code skills: a curated collection of 1000+ agent skills from official dev teams an…"
+      },
+      {
+        "id": "gulucaptain/best-paper-writing-skill",
+        "name": "Best-Paper-Writing-Skill",
+        "categories": [
+          "Requirements"
+        ],
+        "stars": 1695,
+        "source": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
+        "download": "https://github.com/gulucaptain/Best-Paper-Writing-Skill/archive/refs/heads/main.zip",
+        "link": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
+        "install_command": "git clone https://github.com/gulucaptain/Best-Paper-Writing-Skill.git",
+        "reason": "Current stars: 1,695, below 2,000, but 178 new stars in the last 7 days, 1,319 new stars in the last 30 days (counted through 2026-12-19), which meets the fast-growth bar. Summary: [Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experim…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-13T07:55:36+08:00",
     "run_date": "2026-12-13",
     "total_skills": 108,
