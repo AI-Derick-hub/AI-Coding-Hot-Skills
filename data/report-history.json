@@ -1,5 +1,41 @@
 [
   {
+    "run_at": "2026-12-23T07:27:54+08:00",
+    "run_date": "2026-12-23",
+    "total_skills": 114,
+    "new_today": 2,
+    "updated_today": 109,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "niazmorshed2007/reanimate",
+        "name": "reanimate",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4248,
+        "source": "https://github.com/NiazMorshed2007/reanimate",
+        "download": "https://github.com/NiazMorshed2007/reanimate/archive/refs/heads/main.zip",
+        "link": "https://github.com/NiazMorshed2007/reanimate",
+        "install_command": "git clone https://github.com/NiazMorshed2007/reanimate.git",
+        "reason": "Public stars: 4,248, which meets the 2,000-star bar. 272 new stars in the last 7 days, 1,983 new stars in the last 30 days (counted through 2026-12-26). Summary: A Claude Code skill that reverse-engineers any animation frame by frame, then proves the…"
+      },
+      {
+        "id": "tubelabhq/youtube-research-skills",
+        "name": "youtube-research-skills",
+        "categories": [
+          "Development"
+        ],
+        "stars": 1725,
+        "source": "https://github.com/TubeLabHQ/youtube-research-skills",
+        "download": "https://github.com/TubeLabHQ/youtube-research-skills/archive/refs/heads/main.zip",
+        "link": "https://github.com/TubeLabHQ/youtube-research-skills",
+        "install_command": "git clone https://github.com/TubeLabHQ/youtube-research-skills.git",
+        "reason": "Current stars: 1,725, below 2,000, but 257 new stars in the last 7 days, 1,410 new stars in the last 30 days (counted through 2026-12-26), which meets the fast-growth bar. Summary: AI agent skills for YouTube research. Outlier videos, niche finding & validation, competi…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-22T07:27:25+08:00",
     "run_date": "2026-12-22",
     "total_skills": 112,
