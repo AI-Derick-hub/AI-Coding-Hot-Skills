@@ -1,5 +1,67 @@
 [
   {
+    "run_at": "2026-12-25T10:54:13+08:00",
+    "run_date": "2026-12-25",
+    "total_skills": 117,
+    "new_today": 4,
+    "updated_today": 109,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "0x0funky/agent-sprite-forge",
+        "name": "agent-sprite-forge",
+        "categories": [
+          "Development"
+        ],
+        "stars": 7119,
+        "source": "https://github.com/0x0funky/agent-sprite-forge",
+        "download": "https://github.com/0x0funky/agent-sprite-forge/archive/refs/heads/main.zip",
+        "link": "https://github.com/0x0funky/agent-sprite-forge",
+        "install_command": "git clone https://github.com/0x0funky/agent-sprite-forge.git",
+        "reason": "Public stars: 7,119, which meets the 2,000-star bar. 234 new stars in the last 7 days, 1,151 new stars in the last 30 days (counted through 2026-12-26). Summary: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole…"
+      },
+      {
+        "id": "xixu-me/apds",
+        "name": "apds",
+        "categories": [
+          "Development"
+        ],
+        "stars": 4766,
+        "source": "https://github.com/xixu-me/apds",
+        "download": "https://github.com/xixu-me/apds/archive/refs/heads/main.zip",
+        "link": "https://github.com/xixu-me/apds",
+        "install_command": "git clone https://github.com/xixu-me/apds.git",
+        "reason": "Public stars: 4,766, which meets the 2,000-star bar. 4 new stars in the last 7 days, 25 new stars in the last 30 days (counted through 2026-12-26). Summary: Curated list of Agent Skills centered on people, relationships, commemorative scenes, and…"
+      },
+      {
+        "id": "wondelai/skills",
+        "name": "skills",
+        "categories": [
+          "Development"
+        ],
+        "stars": 3867,
+        "source": "https://github.com/wondelai/skills",
+        "download": "https://github.com/wondelai/skills/releases/download/v1.11.0/wondelai-skills.tar.gz",
+        "link": "https://github.com/wondelai/skills",
+        "install_command": "git clone https://github.com/wondelai/skills.git",
+        "reason": "Public stars: 3,867, which meets the 2,000-star bar. 281 new stars in the last 7 days, 1,078 new stars in the last 30 days (counted through 2026-12-26). Summary: Solve business, design and code problems with the methods of well-known books. 67 agent s…"
+      },
+      {
+        "id": "abdiraimov-otabek/dashboard-design-skill",
+        "name": "dashboard-design-skill",
+        "categories": [
+          "Testing"
+        ],
+        "stars": 1675,
+        "source": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+        "download": "https://github.com/abdiraimov-otabek/dashboard-design-skill/archive/refs/heads/main.zip",
+        "link": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
+        "install_command": "git clone https://github.com/abdiraimov-otabek/dashboard-design-skill.git",
+        "reason": "Current stars: 1,675, below 2,000, but 85 new stars in the last 7 days, 482 new stars in the last 30 days (counted through 2026-12-26), which meets the fast-growth bar. Summary: A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, rank…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-24T11:00:23+08:00",
     "run_date": "2026-12-24",
     "total_skills": 113,
