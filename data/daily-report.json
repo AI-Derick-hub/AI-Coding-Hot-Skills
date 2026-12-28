@@ -1,907 +1,931 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Shanghai",
-  "run_at": "2026-12-27T10:15:59+08:00",
-  "run_date": "2026-12-27",
+  "run_at": "2026-12-28T10:40:06+08:00",
+  "run_date": "2026-12-28",
   "total_skills": 117,
   "new_today": 0,
-  "updated_today": 112,
+  "updated_today": 115,
   "removed_today": 0,
   "new_items": [],
   "updated_items": [
     {
       "id": "0x0funky/agent-sprite-forge",
       "name": "agent-sprite-forge",
-      "stars_before": 7462,
-      "stars_after": 8079,
+      "stars_before": 8079,
+      "stars_after": 9196,
       "source": "https://github.com/0x0funky/agent-sprite-forge",
       "download": "https://github.com/0x0funky/agent-sprite-forge/archive/refs/heads/main.zip"
     },
     {
       "id": "abdiraimov-otabek/dashboard-design-skill",
       "name": "dashboard-design-skill",
-      "stars_before": 1687,
-      "stars_after": 1704,
+      "stars_before": 1704,
+      "stars_after": 1711,
       "source": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
       "download": "https://github.com/abdiraimov-otabek/dashboard-design-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "addyosmani/agent-skills",
       "name": "agent-skills",
-      "stars_before": 126769,
-      "stars_after": 126897,
+      "stars_before": 126897,
+      "stars_after": 127033,
       "source": "https://github.com/addyosmani/agent-skills",
       "download": "https://github.com/addyosmani/agent-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "addyosmani/web-quality-skills",
       "name": "web-quality-skills",
-      "stars_before": 3372,
-      "stars_after": 3374,
+      "stars_before": 3374,
+      "stars_after": 3377,
       "source": "https://github.com/addyosmani/web-quality-skills",
       "download": "https://github.com/addyosmani/web-quality-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "agents365-ai/drawio-skill",
       "name": "drawio-skill",
-      "stars_before": 11495,
-      "stars_after": 11505,
+      "stars_before": 11505,
+      "stars_after": 11515,
       "source": "https://github.com/Agents365-ai/drawio-skill",
       "download": "https://github.com/Agents365-ai/drawio-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "agentskills/agentskills",
       "name": "agentskills",
-      "stars_before": 28425,
-      "stars_after": 28445,
+      "stars_before": 28445,
+      "stars_after": 28467,
       "source": "https://github.com/agentskills/agentskills",
       "download": "https://github.com/agentskills/agentskills/archive/refs/heads/main.zip"
     },
     {
       "id": "alchaincyf/darwin-skill",
       "name": "darwin-skill",
-      "stars_before": 7451,
-      "stars_after": 7460,
+      "stars_before": 7460,
+      "stars_after": 7481,
       "source": "https://github.com/alchaincyf/darwin-skill",
       "download": "https://github.com/alchaincyf/darwin-skill/archive/refs/heads/master.zip"
     },
     {
       "id": "alchaincyf/huashu-design",
       "name": "huashu-design",
-      "stars_before": 32845,
-      "stars_after": 32874,
+      "stars_before": 32874,
+      "stars_after": 32917,
       "source": "https://github.com/alchaincyf/huashu-design",
       "download": "https://github.com/alchaincyf/huashu-design/archive/refs/heads/master.zip"
     },
     {
+      "id": "alchaincyf/huashu-skills",
+      "name": "huashu-skills",
+      "stars_before": 2485,
+      "stars_after": 2489,
+      "source": "https://github.com/alchaincyf/huashu-skills",
+      "download": "https://github.com/alchaincyf/huashu-skills/archive/refs/heads/master.zip"
+    },
+    {
       "id": "alirezarezvani/claude-skills",
       "name": "claude-skills",
-      "stars_before": 31635,
-      "stars_after": 31668,
+      "stars_before": 31668,
+      "stars_after": 31696,
       "source": "https://github.com/alirezarezvani/claude-skills",
       "download": "https://github.com/alirezarezvani/claude-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "amelnagdy/delegate-skills",
       "name": "delegate-skills",
-      "stars_before": 2941,
-      "stars_after": 2945,
+      "stars_before": 2945,
+      "stars_after": 2950,
       "source": "https://github.com/amElnagdy/delegate-skills",
       "download": "https://github.com/amElnagdy/delegate-skills/archive/refs/heads/master.zip"
     },
     {
       "id": "anbeime/skill",
       "name": "skill",
-      "stars_before": 10770,
-      "stars_after": 10794,
+      "stars_before": 10794,
+      "stars_after": 10814,
       "source": "https://github.com/anbeime/skill",
       "download": "https://github.com/anbeime/skill/archive/refs/heads/main.zip"
     },
     {
       "id": "andrew-babo/muse4ai",
       "name": "muse4ai",
-      "stars_before": 2851,
-      "stars_after": 2869,
+      "stars_before": 2869,
+      "stars_after": 2896,
       "source": "https://github.com/andrew-babo/muse4ai",
       "download": "https://github.com/andrew-babo/muse4ai/archive/refs/heads/main.zip"
     },
     {
       "id": "antfu/skills",
       "name": "skills",
-      "stars_before": 6175,
-      "stars_after": 6180,
+      "stars_before": 6180,
+      "stars_after": 6179,
       "source": "https://github.com/antfu/skills",
       "download": "https://github.com/antfu/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "anthropics/skills",
       "name": "skills",
-      "stars_before": 212269,
-      "stars_after": 212557,
+      "stars_before": 212557,
+      "stars_after": 212855,
       "source": "https://github.com/anthropics/skills",
       "download": "https://github.com/anthropics/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "apify/agent-skills",
       "name": "agent-skills",
-      "stars_before": 2553,
-      "stars_after": 2556,
+      "stars_before": 2556,
+      "stars_after": 2558,
       "source": "https://github.com/apify/agent-skills",
       "download": "https://github.com/apify/agent-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "appllama/appllama-skills",
       "name": "appllama-skills",
-      "stars_before": 6459,
-      "stars_after": 6473,
+      "stars_before": 6473,
+      "stars_after": 6479,
       "source": "https://github.com/Appllama/appllama-skills",
       "download": "https://github.com/Appllama/appllama-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "avdlee/swiftui-agent-skill",
       "name": "SwiftUI-Agent-Skill",
-      "stars_before": 3996,
-      "stars_after": 3997,
+      "stars_before": 3997,
+      "stars_after": 4000,
       "source": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
       "download": "https://github.com/AvdLee/SwiftUI-Agent-Skill/archive/refs/heads/main.zip"
     },
     {
       "id": "awesome-skills/code-review-skill",
       "name": "code-review-skill",
-      "stars_before": 2468,
-      "stars_after": 2471,
+      "stars_before": 2471,
+      "stars_after": 2476,
       "source": "https://github.com/awesome-skills/code-review-skill",
       "download": "https://github.com/awesome-skills/code-review-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "backnotprop/pstack",
       "name": "pstack",
-      "stars_before": 9306,
-      "stars_after": 9411,
+      "stars_before": 9411,
+      "stars_after": 9561,
       "source": "https://github.com/backnotprop/pstack",
       "download": "https://github.com/backnotprop/pstack/archive/refs/heads/main.zip"
     },
     {
+      "id": "badlogic/pi-skills",
+      "name": "pi-skills",
+      "stars_before": 2716,
+      "stars_after": 2715,
+      "source": "https://github.com/badlogic/pi-skills",
+      "download": "https://github.com/badlogic/pi-skills/archive/refs/heads/main.zip"
+    },
+    {
       "id": "behisecc/awesome-claude-skills",
       "name": "awesome-claude-skills",
-      "stars_before": 10583,
-      "stars_after": 10585,
+      "stars_before": 10585,
+      "stars_after": 10590,
       "source": "https://github.com/BehiSecc/awesome-claude-skills",
       "download": "https://github.com/BehiSecc/awesome-claude-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "benjitaylor/skills",
       "name": "skills",
-      "stars_before": 4807,
-      "stars_after": 4821,
+      "stars_before": 4821,
+      "stars_after": 4837,
       "source": "https://github.com/benjitaylor/skills",
       "download": "https://github.com/benjitaylor/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "bergside/awesome-design-skills",
       "name": "awesome-design-skills",
-      "stars_before": 4186,
-      "stars_after": 4198,
+      "stars_before": 4198,
+      "stars_after": 4206,
       "source": "https://github.com/bergside/awesome-design-skills",
       "download": "https://github.com/bergside/awesome-design-skills/archive/refs/heads/main.zip"
     },
     {
+      "id": "browserbase/skills",
+      "name": "skills",
+      "stars_before": 3772,
+      "stars_after": 3773,
+      "source": "https://github.com/browserbase/skills",
+      "download": "https://github.com/browserbase/skills/archive/refs/heads/main.zip"
+    },
+    {
       "id": "caru-ini/stack-diagram",
       "name": "stack-diagram",
-      "stars_before": 3389,
-      "stars_after": 3395,
+      "stars_before": 3395,
+      "stars_after": 3402,
       "source": "https://github.com/caru-ini/stack-diagram",
       "download": "https://github.com/caru-ini/stack-diagram/releases/download/v0.12.0/stack-diagram.zip"
     },
     {
       "id": "cathrynlavery/diagram-design",
       "name": "diagram-design",
-      "stars_before": 84057,
-      "stars_after": 84211,
+      "stars_before": 84211,
+      "stars_after": 84364,
       "source": "https://github.com/cathrynlavery/diagram-design",
       "download": "https://github.com/cathrynlavery/diagram-design/releases/download/v2.6.286/diagram-design.zip"
     },
     {
       "id": "chuspeeism/dashi-ppt-skill",
       "name": "dashi-ppt-skill",
-      "stars_before": 12077,
-      "stars_after": 12091,
+      "stars_before": 12091,
+      "stars_after": 12109,
       "source": "https://github.com/chuspeeism/dashi-ppt-skill",
       "download": "https://github.com/chuspeeism/dashi-ppt-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "ciembor/agent-rules-books",
       "name": "agent-rules-books",
-      "stars_before": 3572,
-      "stars_after": 3577,
+      "stars_before": 3577,
+      "stars_after": 3580,
       "source": "https://github.com/ciembor/agent-rules-books",
       "download": "https://github.com/ciembor/agent-rules-books/releases/download/v0.5/agent-rules-books-v0.5.zip"
     },
     {
       "id": "cloudflare/security-audit-skill",
       "name": "security-audit-skill",
-      "stars_before": 90264,
-      "stars_after": 90416,
+      "stars_before": 90416,
+      "stars_after": 90628,
       "source": "https://github.com/cloudflare/security-audit-skill",
       "download": "https://github.com/cloudflare/security-audit-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "coleam00/excalidraw-diagram-skill",
       "name": "excalidraw-diagram-skill",
-      "stars_before": 5488,
-      "stars_after": 5494,
+      "stars_before": 5494,
+      "stars_after": 5495,
       "source": "https://github.com/coleam00/excalidraw-diagram-skill",
       "download": "https://github.com/coleam00/excalidraw-diagram-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "composio-community/awesome-codex-skills",
       "name": "awesome-codex-skills",
-      "stars_before": 17673,
-      "stars_after": 17680,
+      "stars_before": 17680,
+      "stars_after": 17690,
       "source": "https://github.com/composio-community/awesome-codex-skills",
       "download": "https://github.com/composio-community/awesome-codex-skills/archive/refs/heads/master.zip"
     },
     {
       "id": "composiohq/awesome-claude-skills",
       "name": "awesome-claude-skills",
-      "stars_before": 82252,
-      "stars_after": 82294,
+      "stars_before": 82294,
+      "stars_after": 82353,
       "source": "https://github.com/ComposioHQ/awesome-claude-skills",
       "download": "https://github.com/ComposioHQ/awesome-claude-skills/archive/refs/heads/master.zip"
     },
     {
       "id": "czlonkowski/n8n-skills",
       "name": "n8n-skills",
-      "stars_before": 6850,
-      "stars_after": 6853,
+      "stars_before": 6853,
+      "stars_after": 6862,
       "source": "https://github.com/czlonkowski/n8n-skills",
       "download": "https://github.com/czlonkowski/n8n-skills/releases/download/v1.39.0/n8n-agents-v1.39.0.zip"
     },
     {
       "id": "daveebbelaar/bama",
       "name": "bama",
-      "stars_before": 2367,
-      "stars_after": 2373,
+      "stars_before": 2373,
+      "stars_after": 2375,
       "source": "https://github.com/daveebbelaar/bama",
       "download": "https://github.com/daveebbelaar/bama/archive/refs/heads/main.zip"
     },
     {
       "id": "davidondrej/skills",
       "name": "skills",
-      "stars_before": 4448,
-      "stars_after": 4449,
+      "stars_before": 4449,
+      "stars_after": 4451,
       "source": "https://github.com/davidondrej/skills",
       "download": "https://github.com/davidondrej/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "deadinternetstudios/100x-engineer-skill",
       "name": "100x-engineer-skill",
-      "stars_before": 9923,
-      "stars_after": 10147,
+      "stars_before": 10147,
+      "stars_after": 10906,
       "source": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "download": "https://github.com/DeadInternetStudios/100x-engineer-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "deanpeters/product-manager-skills",
       "name": "Product-Manager-Skills",
-      "stars_before": 8473,
-      "stars_after": 8477,
+      "stars_before": 8477,
+      "stars_after": 8485,
       "source": "https://github.com/deanpeters/Product-Manager-Skills",
       "download": "https://github.com/deanpeters/Product-Manager-Skills/releases/download/v0.87/01-core-pm-starter-pack.zip"
     },
     {
       "id": "dickwu/apple-design-skill",
       "name": "apple-design-skill",
-      "stars_before": 9673,
-      "stars_after": 9771,
+      "stars_before": 9771,
+      "stars_after": 9951,
       "source": "https://github.com/dickwu/apple-design-skill",
       "download": "https://github.com/dickwu/apple-design-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "dotnet/skills",
       "name": "skills",
-      "stars_before": 6632,
-      "stars_after": 6641,
+      "stars_before": 6641,
+      "stars_after": 6648,
       "source": "https://github.com/dotnet/skills",
       "download": "https://github.com/dotnet/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "emilkowalski/skills",
       "name": "skills",
-      "stars_before": 68201,
-      "stars_after": 68451,
+      "stars_before": 68451,
+      "stars_after": 68778,
       "source": "https://github.com/emilkowalski/skills",
       "download": "https://github.com/emilkowalski/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "ericjujianzou/rederive",
       "name": "rederive",
-      "stars_before": 2743,
-      "stars_after": 2758,
+      "stars_before": 2758,
+      "stars_after": 2769,
       "source": "https://github.com/EricJujianZou/rederive",
       "download": "https://github.com/EricJujianZou/rederive/archive/refs/heads/master.zip"
     },
     {
       "id": "erkamyaman/unslop-anything",
       "name": "unslop-anything",
-      "stars_before": 5246,
-      "stars_after": 5285,
+      "stars_before": 5285,
+      "stars_after": 5336,
       "source": "https://github.com/erkamyaman/unslop-anything",
       "download": "https://github.com/erkamyaman/unslop-anything/archive/refs/heads/main.zip"
     },
     {
       "id": "expo/skills",
       "name": "skills",
-      "stars_before": 4462,
-      "stars_after": 4471,
+      "stars_before": 4471,
+      "stars_after": 4476,
       "source": "https://github.com/expo/skills",
       "download": "https://github.com/expo/skills/archive/refs/heads/main.zip"
     },
     {
+      "id": "forcedotcom/sf-skills",
+      "name": "sf-skills",
+      "stars_before": 1797,
+      "stars_after": 1798,
+      "source": "https://github.com/forcedotcom/sf-skills",
+      "download": "https://github.com/forcedotcom/sf-skills/archive/refs/heads/main.zip"
+    },
+    {
       "id": "foryourhealth111-pixel/vibe-skills",
       "name": "Vibe-Skills",
-      "stars_before": 3892,
-      "stars_after": 3893,
+      "stars_before": 3893,
+      "stars_after": 3895,
       "source": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
       "download": "https://github.com/foryourhealth111-pixel/Vibe-Skills/releases/download/v4.1.2/vibe-skills-4.1.2-public.zip"
     },
     {
       "id": "gamedev-skills/awesome-gamedev-agent-skills",
       "name": "awesome-gamedev-agent-skills",
-      "stars_before": 18127,
-      "stars_after": 18399,
+      "stars_before": 18399,
+      "stars_after": 18677,
       "source": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "download": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases/download/v3.1.0/gamedev-skills.zip"
     },
     {
       "id": "gentleman-programming/gentle-ai",
       "name": "gentle-ai",
-      "stars_before": 10111,
-      "stars_after": 10115,
+      "stars_before": 10115,
+      "stars_after": 10127,
       "source": "https://github.com/Gentleman-Programming/gentle-ai",
       "download": "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.4.0/gentle-ai-release-provenance-v1.tar.gz"
     },
     {
       "id": "github/awesome-copilot",
       "name": "awesome-copilot",
-      "stars_before": 42439,
-      "stars_after": 42455,
+      "stars_before": 42455,
+      "stars_after": 42491,
       "source": "https://github.com/github/awesome-copilot",
       "download": "https://github.com/github/awesome-copilot/archive/refs/heads/main.zip"
     },
     {
       "id": "google-labs-code/stitch-skills",
       "name": "stitch-skills",
-      "stars_before": 18998,
-      "stars_after": 19050,
+      "stars_before": 19050,
+      "stars_after": 19091,
       "source": "https://github.com/google-labs-code/stitch-skills",
       "download": "https://github.com/google-labs-code/stitch-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "google/skills",
       "name": "skills",
-      "stars_before": 27670,
-      "stars_after": 27738,
+      "stars_before": 27738,
+      "stars_after": 27821,
       "source": "https://github.com/google/skills",
       "download": "https://github.com/google/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "gotalab/cc-sdd",
       "name": "cc-sdd",
-      "stars_before": 3819,
-      "stars_after": 3820,
+      "stars_before": 3820,
+      "stars_after": 3823,
       "source": "https://github.com/gotalab/cc-sdd",
       "download": "https://github.com/gotalab/cc-sdd/archive/refs/heads/main.zip"
     },
     {
       "id": "greensock/gsap-skills",
       "name": "gsap-skills",
-      "stars_before": 20460,
-      "stars_after": 20521,
+      "stars_before": 20521,
+      "stars_after": 20566,
       "source": "https://github.com/greensock/gsap-skills",
       "download": "https://github.com/greensock/gsap-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "gulucaptain/best-paper-writing-skill",
       "name": "Best-Paper-Writing-Skill",
-      "stars_before": 2019,
-      "stars_after": 2080,
+      "stars_before": 2080,
+      "stars_after": 2127,
       "source": "https://github.com/gulucaptain/Best-Paper-Writing-Skill",
       "download": "https://github.com/gulucaptain/Best-Paper-Writing-Skill/archive/refs/heads/main.zip"
     },
     {
       "id": "hanzohanzhe/grandet",
       "name": "Grandet",
-      "stars_before": 2127,
-      "stars_after": 2144,
+      "stars_before": 2144,
+      "stars_after": 2164,
       "source": "https://github.com/hanzohanzhe/Grandet",
       "download": "https://github.com/hanzohanzhe/Grandet/releases/download/skill-v0.3.0-build.20261018b/grandet-api-price-finder-0.3.0.zip"
     },
     {
       "id": "heilcheng/awesome-agent-skills",
       "name": "awesome-agent-skills",
-      "stars_before": 6534,
-      "stars_after": 6537,
+      "stars_before": 6537,
+      "stars_after": 6542,
       "source": "https://github.com/heilcheng/awesome-agent-skills",
       "download": "https://github.com/heilcheng/awesome-agent-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "hesreallyhim/awesome-claude-code",
       "name": "awesome-claude-code",
-      "stars_before": 60756,
-      "stars_after": 60831,
+      "stars_before": 60831,
+      "stars_after": 60912,
       "source": "https://github.com/hesreallyhim/awesome-claude-code",
       "download": "https://github.com/hesreallyhim/awesome-claude-code/archive/refs/heads/main.zip"
     },
     {
       "id": "htdt/godogen",
       "name": "godogen",
-      "stars_before": 7908,
-      "stars_after": 7929,
+      "stars_before": 7929,
+      "stars_after": 7949,
       "source": "https://github.com/htdt/godogen",
       "download": "https://github.com/htdt/godogen/archive/refs/heads/master.zip"
     },
     {
       "id": "jakeschincariol/replica-skill",
       "name": "replica-skill",
-      "stars_before": 12974,
-      "stars_after": 13046,
+      "stars_before": 13046,
+      "stars_after": 13114,
       "source": "https://github.com/Jakeschincariol/replica-skill",
       "download": "https://github.com/Jakeschincariol/replica-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "jakubkrehel/skills",
       "name": "skills",
-      "stars_before": 14610,
-      "stars_after": 14640,
+      "stars_before": 14640,
+      "stars_after": 14669,
       "source": "https://github.com/jakubkrehel/skills",
       "download": "https://github.com/jakubkrehel/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "janestreet/agent_skills",
       "name": "agent_skills",
-      "stars_before": 21698,
-      "stars_after": 21757,
+      "stars_before": 21757,
+      "stars_after": 21880,
       "source": "https://github.com/janestreet/agent_skills",
       "download": "https://github.com/janestreet/agent_skills/archive/refs/heads/master.zip"
     },
     {
       "id": "jeffallan/claude-skills",
       "name": "claude-skills",
-      "stars_before": 12798,
-      "stars_after": 12806,
+      "stars_before": 12806,
+      "stars_after": 12825,
       "source": "https://github.com/Jeffallan/claude-skills",
       "download": "https://github.com/Jeffallan/claude-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "jimliu/baoyu-skills",
       "name": "baoyu-skills",
-      "stars_before": 28728,
-      "stars_after": 28748,
+      "stars_before": 28748,
+      "stars_after": 28774,
       "source": "https://github.com/JimLiu/baoyu-skills",
       "download": "https://github.com/JimLiu/baoyu-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "jnmetacode/superpowers-zh",
       "name": "superpowers-zh",
-      "stars_before": 8777,
-      "stars_after": 8774,
+      "stars_before": 8774,
+      "stars_after": 8777,
       "source": "https://github.com/jnMetaCode/superpowers-zh",
       "download": "https://github.com/jnMetaCode/superpowers-zh/archive/refs/heads/main.zip"
     },
     {
       "id": "jtydhr88/screenwriting-skills",
       "name": "screenwriting-skills",
-      "stars_before": 2420,
-      "stars_after": 2428,
+      "stars_before": 2428,
+      "stars_after": 2437,
       "source": "https://github.com/jtydhr88/screenwriting-skills",
       "download": "https://github.com/jtydhr88/screenwriting-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "juliobsz/skills",
       "name": "skills",
-      "stars_before": 2096,
-      "stars_after": 2104,
+      "stars_before": 2104,
+      "stars_after": 2108,
       "source": "https://github.com/juliobsz/skills",
       "download": "https://github.com/juliobsz/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "kkkkhazix/khazix-skills",
       "name": "khazix-skills",
-      "stars_before": 24676,
-      "stars_after": 24725,
+      "stars_before": 24725,
+      "stars_after": 24849,
       "source": "https://github.com/KKKKhazix/khazix-skills",
       "download": "https://github.com/KKKKhazix/khazix-skills/releases/download/v1.4.4/agent-cast-1.4.4.zip"
     },
     {
       "id": "kubai087/kubai-icons",
       "name": "kubai-icons",
-      "stars_before": 2362,
-      "stars_after": 2377,
+      "stars_before": 2377,
+      "stars_after": 2408,
       "source": "https://github.com/kubai087/kubai-icons",
       "download": "https://github.com/kubai087/kubai-icons/archive/refs/heads/master.zip"
     },
     {
       "id": "lennney/stop-that-shit",
       "name": "stop-that-shit",
-      "stars_before": 4281,
-      "stars_after": 4280,
+      "stars_before": 4280,
+      "stars_after": 4284,
       "source": "https://github.com/lennney/stop-that-shit",
       "download": "https://github.com/lennney/stop-that-shit/releases/download/0.3.1/stop-that-shit-0.3.1.zip"
     },
     {
       "id": "leonxlnx/taste-skill",
       "name": "taste-skill",
-      "stars_before": 133616,
-      "stars_after": 133919,
+      "stars_before": 133919,
+      "stars_after": 134281,
       "source": "https://github.com/Leonxlnx/taste-skill",
       "download": "https://github.com/Leonxlnx/taste-skill/releases/download/v2.6.0/design-taste-frontend-2.6.0.zip"
     },
     {
-      "id": "libukai/awesome-agent-skills",
-      "name": "awesome-agent-skills",
-      "stars_before": 5260,
-      "stars_after": 5263,
-      "source": "https://github.com/libukai/awesome-agent-skills",
-      "download": "https://github.com/libukai/awesome-agent-skills/archive/refs/heads/main.zip"
-    },
-    {
       "id": "majidmanzarpour/threejs-game-skills",
       "name": "threejs-game-skills",
-      "stars_before": 4003,
-      "stars_after": 4034,
+      "stars_before": 4034,
+      "stars_after": 4055,
       "source": "https://github.com/majidmanzarpour/threejs-game-skills",
       "download": "https://github.com/majidmanzarpour/threejs-game-skills/archive/refs/heads/main.zip"
     },
     {
+      "id": "markdown-viewer/skills",
+      "name": "skills",
+      "stars_before": 3443,
+      "stars_after": 3445,
+      "source": "https://github.com/markdown-viewer/skills",
+      "download": "https://github.com/markdown-viewer/skills/archive/refs/heads/main.zip"
+    },
+    {
       "id": "mattpocock/skills",
       "name": "skills",
-      "stars_before": 357548,
-      "stars_after": 358098,
+      "stars_before": 358098,
+      "stars_after": 358673,
       "source": "https://github.com/mattpocock/skills",
       "download": "https://github.com/mattpocock/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "mengto/skills",
       "name": "Skills",
-      "stars_before": 14054,
-      "stars_after": 14207,
+      "stars_before": 14207,
+      "stars_after": 14383,
       "source": "https://github.com/MengTo/Skills",
       "download": "https://github.com/MengTo/Skills/releases/download/bw/build-animation.zip"
     },
     {
       "id": "microsoft/skills",
       "name": "skills",
-      "stars_before": 3375,
-      "stars_after": 3383,
+      "stars_before": 3383,
+      "stars_after": 3385,
       "source": "https://github.com/microsoft/skills",
       "download": "https://github.com/microsoft/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "multica-ai/andrej-karpathy-skills",
       "name": "andrej-karpathy-skills",
-      "stars_before": 243199,
-      "stars_after": 243326,
+      "stars_before": 243326,
+      "stars_after": 243479,
       "source": "https://github.com/multica-ai/andrej-karpathy-skills",
       "download": "https://github.com/multica-ai/andrej-karpathy-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "muratcankoylan/agent-skills-for-context-engineering",
       "name": "Agent-Skills-for-Context-Engineering",
-      "stars_before": 18583,
-      "stars_after": 18584,
+      "stars_before": 18584,
+      "stars_after": 18588,
       "source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
       "download": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/releases/download/v3.0.0-rc.4/context-engineering-3.0.0-rc.4-source.zip"
     },
     {
       "id": "nateherkai/scroll-craft",
       "name": "scroll-craft",
-      "stars_before": 6727,
-      "stars_after": 6747,
+      "stars_before": 6747,
+      "stars_after": 6764,
       "source": "https://github.com/nateherkai/scroll-craft",
       "download": "https://github.com/nateherkai/scroll-craft/archive/refs/heads/main.zip"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill",
       "name": "ui-ux-pro-max-skill",
-      "stars_before": 171875,
-      "stars_after": 173059,
+      "stars_before": 173059,
+      "stars_after": 173929,
       "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "download": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "niazmorshed2007/reanimate",
       "name": "reanimate",
-      "stars_before": 4342,
-      "stars_after": 4381,
+      "stars_before": 4381,
+      "stars_after": 4420,
       "source": "https://github.com/NiazMorshed2007/reanimate",
       "download": "https://github.com/NiazMorshed2007/reanimate/archive/refs/heads/main.zip"
     },
     {
       "id": "ningzimu/codex-ppt-skill",
       "name": "codex-ppt-skill",
-      "stars_before": 8686,
-      "stars_after": 8694,
+      "stars_before": 8694,
+      "stars_after": 8712,
       "source": "https://github.com/ningzimu/codex-ppt-skill",
       "download": "https://github.com/ningzimu/codex-ppt-skill/releases/download/v0.6.0/codex-ppt-skill-v0.6.0.zip"
     },
     {
       "id": "nvidia/skills",
       "name": "skills",
-      "stars_before": 4621,
-      "stars_after": 4632,
+      "stars_before": 4632,
+      "stars_after": 4645,
       "source": "https://github.com/NVIDIA/skills",
       "download": "https://github.com/NVIDIA/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "obra/superpowers",
       "name": "superpowers",
-      "stars_before": 343748,
-      "stars_after": 344153,
+      "stars_before": 344153,
+      "stars_after": 344596,
       "source": "https://github.com/obra/superpowers",
       "download": "https://github.com/obra/superpowers/archive/refs/heads/main.zip"
     },
     {
       "id": "oil-oil/oil-ui",
       "name": "oil-ui",
-      "stars_before": 4862,
-      "stars_after": 4887,
+      "stars_before": 4887,
+      "stars_after": 4917,
       "source": "https://github.com/oil-oil/oil-ui",
       "download": "https://github.com/oil-oil/oil-ui/releases/download/v0.38.0/oil-ui-0.38.0.tar.gz"
     },
     {
       "id": "op7418/guizang-ppt-skill",
       "name": "guizang-ppt-skill",
-      "stars_before": 31754,
-      "stars_after": 31773,
+      "stars_before": 31773,
+      "stars_after": 31802,
       "source": "https://github.com/op7418/guizang-ppt-skill",
       "download": "https://github.com/op7418/guizang-ppt-skill/archive/refs/heads/main.zip"
     },
     {
       "id": "openai/skills",
       "name": "skills",
-      "stars_before": 30792,
-      "stars_after": 30825,
+      "stars_before": 30825,
+      "stars_after": 30848,
       "source": "https://github.com/openai/skills",
       "download": "https://github.com/openai/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "orchestra-research/ai-research-skills",
       "name": "AI-Research-SKILLs",
-      "stars_before": 15456,
-      "stars_after": 15468,
+      "stars_before": 15468,
+      "stars_after": 15490,
       "source": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "download": "https://github.com/Orchestra-Research/AI-Research-SKILLs/archive/refs/heads/main.zip"
     },
     {
       "id": "plannotator/effective-html",
       "name": "effective-html",
-      "stars_before": 4489,
-      "stars_after": 4492,
+      "stars_before": 4492,
+      "stars_after": 4502,
       "source": "https://github.com/plannotator/effective-html",
       "download": "https://github.com/plannotator/effective-html/archive/refs/heads/main.zip"
     },
     {
       "id": "plugin87/ux-ui-agent-skills",
       "name": "ux-ui-agent-skills",
-      "stars_before": 3355,
-      "stars_after": 3362,
+      "stars_before": 3362,
+      "stars_after": 3365,
       "source": "https://github.com/plugin87/ux-ui-agent-skills",
       "download": "https://github.com/plugin87/ux-ui-agent-skills/releases/download/v3.1.1/ux-ui-agent-skills-gemini.tar.gz"
     },
     {
       "id": "remotion-dev/skills",
       "name": "skills",
-      "stars_before": 10248,
-      "stars_after": 10314,
+      "stars_before": 10314,
+      "stars_after": 10438,
       "source": "https://github.com/remotion-dev/skills",
       "download": "https://github.com/remotion-dev/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "rohitg00/awesome-claude-code-toolkit",
       "name": "awesome-claude-code-toolkit",
-      "stars_before": 2939,
-      "stars_after": 2941,
+      "stars_before": 2941,
+      "stars_after": 2943,
       "source": "https://github.com/rohitg00/awesome-claude-code-toolkit",
       "download": "https://github.com/rohitg00/awesome-claude-code-toolkit/archive/refs/heads/main.zip"
     },
     {
       "id": "samber/cc-skills-golang",
       "name": "cc-skills-golang",
-      "stars_before": 4204,
-      "stars_after": 4209,
+      "stars_before": 4209,
+      "stars_after": 4211,
       "source": "https://github.com/samber/cc-skills-golang",
       "download": "https://github.com/samber/cc-skills-golang/archive/refs/heads/main.zip"
     },
     {
       "id": "scrolltide/ai-studio-skill",
       "name": "ai-studio-skill",
-      "stars_before": 1915,
-      "stars_after": 2028,
+      "stars_before": 2028,
+      "stars_after": 2105,
       "source": "https://github.com/scrolltide/ai-studio-skill",
       "download": "https://github.com/scrolltide/ai-studio-skill/releases/download/v1.1.0/scrolltide-ai-studio.zip"
     },
     {
       "id": "sickn33/agentic-awesome-skills",
       "name": "agentic-awesome-skills",
-      "stars_before": 55070,
-      "stars_after": 55227,
+      "stars_before": 55227,
+      "stars_after": 55483,
       "source": "https://github.com/sickn33/agentic-awesome-skills",
       "download": "https://github.com/sickn33/agentic-awesome-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "supabase/agent-skills",
       "name": "agent-skills",
-      "stars_before": 3287,
-      "stars_after": 3296,
+      "stars_before": 3296,
+      "stars_after": 3302,
       "source": "https://github.com/supabase/agent-skills",
       "download": "https://github.com/supabase/agent-skills/releases/download/v0.1.9/supabase-postgres-best-practices.tar.gz"
     },
     {
       "id": "sybil-solutions/inference-optimisation-skill",
       "name": "inference-optimisation-skill",
-      "stars_before": 3865,
-      "stars_after": 3870,
+      "stars_before": 3870,
+      "stars_after": 3880,
       "source": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "download": "https://github.com/sybil-solutions/inference-optimisation-skill/archive/refs/heads/main.zip"
     },
     {
-      "id": "tech-leads-club/agent-skills",
-      "name": "agent-skills",
-      "stars_before": 7316,
-      "stars_after": 7317,
-      "source": "https://github.com/tech-leads-club/agent-skills",
-      "download": "https://github.com/tech-leads-club/agent-skills/archive/refs/heads/main.zip"
-    },
-    {
       "id": "travisvn/awesome-claude-skills",
       "name": "awesome-claude-skills",
-      "stars_before": 16197,
-      "stars_after": 16209,
+      "stars_before": 16209,
+      "stars_after": 16219,
       "source": "https://github.com/travisvn/awesome-claude-skills",
       "download": "https://github.com/travisvn/awesome-claude-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "trystan-sa/product-engineer-skills",
       "name": "product-engineer-skills",
-      "stars_before": 2091,
-      "stars_after": 2092,
+      "stars_before": 2092,
+      "stars_after": 2093,
       "source": "https://github.com/Trystan-SA/product-engineer-skills",
       "download": "https://github.com/Trystan-SA/product-engineer-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "tt-a1i/archify",
       "name": "archify",
-      "stars_before": 114120,
-      "stars_after": 114425,
+      "stars_before": 114425,
+      "stars_after": 114709,
       "source": "https://github.com/tt-a1i/archify",
-      "download": "https://github.com/tt-a1i/archify/releases/download/v3.4.0/archify.zip"
+      "download": "https://github.com/tt-a1i/archify/releases/download/v3.5.0/archify.zip"
     },
     {
       "id": "tubelabhq/youtube-research-skills",
       "name": "youtube-research-skills",
-      "stars_before": 1805,
-      "stars_after": 1845,
+      "stars_before": 1845,
+      "stars_after": 1853,
       "source": "https://github.com/TubeLabHQ/youtube-research-skills",
       "download": "https://github.com/TubeLabHQ/youtube-research-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "tw93/kami",
       "name": "Kami",
-      "stars_before": 12894,
-      "stars_after": 12897,
+      "stars_before": 12897,
+      "stars_after": 12901,
       "source": "https://github.com/tw93/Kami",
       "download": "https://github.com/tw93/Kami/releases/download/V1.22.0/kami.zip"
     },
     {
       "id": "tw93/waza",
       "name": "Waza",
-      "stars_before": 7766,
-      "stars_after": 7769,
+      "stars_before": 7769,
+      "stars_after": 7775,
       "source": "https://github.com/tw93/Waza",
       "download": "https://github.com/tw93/Waza/releases/download/v3.45.0/waza.zip"
     },
     {
       "id": "twostraws/swift-agent-skills",
       "name": "Swift-Agent-Skills",
-      "stars_before": 3169,
-      "stars_after": 3171,
+      "stars_before": 3171,
+      "stars_after": 3173,
       "source": "https://github.com/twostraws/Swift-Agent-Skills",
       "download": "https://github.com/twostraws/Swift-Agent-Skills/archive/refs/heads/main.zip"
     },
     {
       "id": "typesafe-ai/skills",
       "name": "skills",
-      "stars_before": 2957,
-      "stars_after": 2956,
+      "stars_before": 2956,
+      "stars_after": 2959,
       "source": "https://github.com/typesafe-ai/skills",
       "download": "https://github.com/typesafe-ai/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "vercel-labs/agent-skills",
       "name": "agent-skills",
-      "stars_before": 36372,
-      "stars_after": 36397,
+      "stars_before": 36397,
+      "stars_after": 36438,
       "source": "https://github.com/vercel-labs/agent-skills",
       "download": "https://github.com/vercel-labs/agent-skills/releases/download/agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97/vercel-composition-patterns.tar.gz"
     },
     {
       "id": "vibe-motion/skills",
       "name": "skills",
-      "stars_before": 3089,
-      "stars_after": 3104,
+      "stars_before": 3104,
+      "stars_after": 3125,
       "source": "https://github.com/vibe-motion/skills",
       "download": "https://github.com/vibe-motion/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "vinvcn/mattpocock-skills-zh-cn",
       "name": "mattpocock-skills-zh-CN",
-      "stars_before": 6911,
-      "stars_after": 6931,
+      "stars_before": 6931,
+      "stars_after": 6952,
       "source": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
       "download": "https://github.com/vinvcn/mattpocock-skills-zh-CN/archive/refs/heads/main.zip"
     },
     {
       "id": "voltagent/awesome-agent-skills",
       "name": "claude-code-skills",
-      "stars_before": 38580,
-      "stars_after": 38615,
+      "stars_before": 38615,
+      "stars_after": 38650,
       "source": "https://github.com/VoltAgent/claude-code-skills",
       "download": "https://github.com/VoltAgent/claude-code-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "voltagent/claude-code-skills",
       "name": "claude-code-skills",
-      "stars_before": 38580,
-      "stars_after": 38615,
+      "stars_before": 38615,
+      "stars_after": 38650,
       "source": "https://github.com/VoltAgent/claude-code-skills",
       "download": "https://github.com/VoltAgent/claude-code-skills/archive/refs/heads/main.zip"
     },
     {
       "id": "vuejs-ai/skills",
       "name": "skills",
-      "stars_before": 3490,
-      "stars_after": 3492,
+      "stars_before": 3492,
+      "stars_after": 3491,
       "source": "https://github.com/vuejs-ai/skills",
       "download": "https://github.com/vuejs-ai/skills/archive/refs/heads/main.zip"
     },
     {
       "id": "wondelai/skills",
       "name": "skills",
-      "stars_before": 4009,
-      "stars_after": 4138,
+      "stars_before": 4138,
+      "stars_after": 4318,
       "source": "https://github.com/wondelai/skills",
       "download": "https://github.com/wondelai/skills/releases/download/v1.11.0/wondelai-skills.tar.gz"
     },
     {
       "id": "wshobson/agents",
       "name": "agents",
-      "stars_before": 44118,
-      "stars_after": 44142,
+      "stars_before": 44142,
+      "stars_after": 44185,
       "source": "https://github.com/wshobson/agents",
       "download": "https://github.com/wshobson/agents/archive/refs/heads/main.zip"
     },
     {
       "id": "xianyu110/awesome-openclaw-tutorial",
       "name": "awesome-openclaw-tutorial",
-      "stars_before": 4580,
-      "stars_after": 4579,
+      "stars_before": 4579,
+      "stars_after": 4580,
       "source": "https://github.com/xianyu110/awesome-openclaw-tutorial",
       "download": "https://github.com/xianyu110/awesome-openclaw-tutorial/archive/refs/heads/main.zip"
     },
     {
       "id": "xiaoyecodes/code-animation-prompts",
       "name": "code-animation-prompts",
-      "stars_before": 2205,
-      "stars_after": 2212,
+      "stars_before": 2212,
+      "stars_after": 2220,
       "source": "https://github.com/XiaoyeCodes/code-animation-prompts",
       "download": "https://github.com/XiaoyeCodes/code-animation-prompts/archive/refs/heads/main.zip"
     },
     {
       "id": "xixu-me/apds",
       "name": "apds",
-      "stars_before": 4766,
-      "stars_after": 4765,
+      "stars_before": 4765,
+      "stars_after": 4764,
       "source": "https://github.com/xixu-me/apds",
       "download": "https://github.com/xixu-me/apds/archive/refs/heads/main.zip"
     }
@@ -944,7 +968,7 @@
       "pptx OR powerpoint OR diagram skill in:description stars:80..1999"
     ],
     "considered": 138,
-    "rejected": 253,
+    "rejected": 252,
     "growth_checks": 20
   }
 }
