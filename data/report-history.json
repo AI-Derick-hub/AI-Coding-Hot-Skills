@@ -1,5 +1,28 @@
 [
   {
+    "run_at": "2026-12-29T12:33:39+08:00",
+    "run_date": "2026-12-29",
+    "total_skills": 118,
+    "new_today": 1,
+    "updated_today": 113,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "conorbronsdon/avoid-ai-writing",
+        "name": "avoid-ai-writing",
+        "categories": [
+          "Development"
+        ],
+        "stars": 7095,
+        "source": "https://github.com/conorbronsdon/avoid-ai-writing",
+        "download": "https://github.com/conorbronsdon/avoid-ai-writing/releases/download/v3.44.1/AvoidAIWriting.zip",
+        "link": "https://github.com/conorbronsdon/avoid-ai-writing",
+        "install_command": "git clone https://github.com/conorbronsdon/avoid-ai-writing.git",
+        "reason": "Public stars: 7,095, which meets the 2,000-star bar. 239 new stars in the last 7 days, 694 new stars in the last 30 days (counted through 2027-01-02). Summary: Skill that audits and rewrites content to remove AI writing patterns. Use it with your fa…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-28T10:40:06+08:00",
     "run_date": "2026-12-28",
     "total_skills": 117,
