@@ -3,7 +3,7 @@
   "timezone": "Asia/Shanghai",
   "repos": {
     "addyosmani/agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -156,11 +156,15 @@
         {
           "date": "2026-12-29",
           "stars": 127241
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 127452
         }
       ]
     },
     "addyosmani/web-quality-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -313,11 +317,15 @@
         {
           "date": "2026-12-29",
           "stars": 3376
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3380
         }
       ]
     },
     "agents365-ai/drawio-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -470,11 +478,15 @@
         {
           "date": "2026-12-29",
           "stars": 11526
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 11535
         }
       ]
     },
     "agentskills/agentskills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -627,11 +639,15 @@
         {
           "date": "2026-12-29",
           "stars": 28507
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 28543
         }
       ]
     },
     "alchaincyf/darwin-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -784,11 +800,15 @@
         {
           "date": "2026-12-29",
           "stars": 7503
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7528
         }
       ]
     },
     "alchaincyf/huashu-design": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -941,11 +961,15 @@
         {
           "date": "2026-12-29",
           "stars": 32979
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 33025
         }
       ]
     },
     "alchaincyf/huashu-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -1098,11 +1122,15 @@
         {
           "date": "2026-12-29",
           "stars": 2493
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2496
         }
       ]
     },
     "alirezarezvani/claude-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -1255,11 +1283,15 @@
         {
           "date": "2026-12-29",
           "stars": 31724
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 31763
         }
       ]
     },
     "amelnagdy/delegate-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -1412,11 +1444,15 @@
         {
           "date": "2026-12-29",
           "stars": 2965
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2980
         }
       ]
     },
     "anbeime/skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -1569,11 +1605,15 @@
         {
           "date": "2026-12-29",
           "stars": 10845
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 10868
         }
       ]
     },
     "antfu/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -1726,11 +1766,15 @@
         {
           "date": "2026-12-29",
           "stars": 6180
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6179
         }
       ]
     },
     "anthropics/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -1883,11 +1927,15 @@
         {
           "date": "2026-12-29",
           "stars": 213236
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 213553
         }
       ]
     },
     "apify/agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2040,11 +2088,15 @@
         {
           "date": "2026-12-29",
           "stars": 2558
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2560
         }
       ]
     },
     "appllama/appllama-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2197,11 +2249,15 @@
         {
           "date": "2026-12-29",
           "stars": 6483
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6488
         }
       ]
     },
     "avdlee/swiftui-agent-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2354,11 +2410,15 @@
         {
           "date": "2026-12-29",
           "stars": 4003
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4004
         }
       ]
     },
     "awesome-skills/code-review-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2511,11 +2571,15 @@
         {
           "date": "2026-12-29",
           "stars": 2483
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2484
         }
       ]
     },
     "backnotprop/pstack": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2668,11 +2732,15 @@
         {
           "date": "2026-12-29",
           "stars": 9780
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 10007
         }
       ]
     },
     "badlogic/pi-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2825,11 +2893,15 @@
         {
           "date": "2026-12-29",
           "stars": 2718
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2720
         }
       ]
     },
     "behisecc/awesome-claude-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -2982,11 +3054,15 @@
         {
           "date": "2026-12-29",
           "stars": 10591
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 10597
         }
       ]
     },
     "benjitaylor/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -3139,11 +3215,15 @@
         {
           "date": "2026-12-29",
           "stars": 4849
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4855
         }
       ]
     },
     "bergside/awesome-design-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -3296,11 +3376,15 @@
         {
           "date": "2026-12-29",
           "stars": 4219
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4228
         }
       ]
     },
     "browserbase/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -3453,11 +3537,15 @@
         {
           "date": "2026-12-29",
           "stars": 3775
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3775
         }
       ]
     },
     "caru-ini/stack-diagram": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -3610,11 +3698,15 @@
         {
           "date": "2026-12-29",
           "stars": 3408
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3414
         }
       ]
     },
     "cathrynlavery/diagram-design": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -3767,11 +3859,15 @@
         {
           "date": "2026-12-29",
           "stars": 84573
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 84734
         }
       ]
     },
     "chuspeeism/dashi-ppt-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -3924,11 +4020,15 @@
         {
           "date": "2026-12-29",
           "stars": 12131
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 12143
         }
       ]
     },
     "ciembor/agent-rules-books": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -4081,11 +4181,15 @@
         {
           "date": "2026-12-29",
           "stars": 3587
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3589
         }
       ]
     },
     "cloudflare/security-audit-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -4238,11 +4342,15 @@
         {
           "date": "2026-12-29",
           "stars": 90897
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 91178
         }
       ]
     },
     "coleam00/excalidraw-diagram-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -4395,11 +4503,15 @@
         {
           "date": "2026-12-29",
           "stars": 5499
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 5503
         }
       ]
     },
     "composio-community/awesome-codex-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -4552,11 +4664,15 @@
         {
           "date": "2026-12-29",
           "stars": 17693
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 17705
         }
       ]
     },
     "composiohq/awesome-claude-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -4709,11 +4825,15 @@
         {
           "date": "2026-12-29",
           "stars": 82429
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 82478
         }
       ]
     },
     "czlonkowski/n8n-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -4866,11 +4986,15 @@
         {
           "date": "2026-12-29",
           "stars": 6866
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6878
         }
       ]
     },
     "daveebbelaar/bama": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5023,11 +5147,15 @@
         {
           "date": "2026-12-29",
           "stars": 2376
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2376
         }
       ]
     },
     "davidondrej/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5180,11 +5308,15 @@
         {
           "date": "2026-12-29",
           "stars": 4453
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4453
         }
       ]
     },
     "deanpeters/product-manager-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5337,11 +5469,15 @@
         {
           "date": "2026-12-29",
           "stars": 8496
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 8502
         }
       ]
     },
     "dotnet/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5494,11 +5630,15 @@
         {
           "date": "2026-12-29",
           "stars": 6652
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6657
         }
       ]
     },
     "emilkowalski/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5651,11 +5791,15 @@
         {
           "date": "2026-12-29",
           "stars": 69019
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 69233
         }
       ]
     },
     "expo/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5808,11 +5952,15 @@
         {
           "date": "2026-12-29",
           "stars": 4480
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4488
         }
       ]
     },
     "foryourhealth111-pixel/vibe-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -5965,11 +6113,15 @@
         {
           "date": "2026-12-29",
           "stars": 3896
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3899
         }
       ]
     },
     "gamedev-skills/awesome-gamedev-agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -6122,11 +6274,15 @@
         {
           "date": "2026-12-29",
           "stars": 18981
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 19307
         }
       ]
     },
     "gentleman-programming/gentle-ai": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -6279,11 +6435,15 @@
         {
           "date": "2026-12-29",
           "stars": 10136
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 10155
         }
       ]
     },
     "github/awesome-copilot": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -6436,11 +6596,15 @@
         {
           "date": "2026-12-29",
           "stars": 42526
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 42556
         }
       ]
     },
     "google-labs-code/stitch-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -6593,11 +6757,15 @@
         {
           "date": "2026-12-29",
           "stars": 19131
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 19164
         }
       ]
     },
     "google/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -6750,11 +6918,15 @@
         {
           "date": "2026-12-29",
           "stars": 27914
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 27955
         }
       ]
     },
     "gotalab/cc-sdd": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -6907,11 +7079,15 @@
         {
           "date": "2026-12-29",
           "stars": 3824
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3824
         }
       ]
     },
     "greensock/gsap-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -7064,11 +7240,15 @@
         {
           "date": "2026-12-29",
           "stars": 20617
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 20675
         }
       ]
     },
     "heilcheng/awesome-agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -7221,11 +7401,15 @@
         {
           "date": "2026-12-29",
           "stars": 6543
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6543
         }
       ]
     },
     "hesreallyhim/awesome-claude-code": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -7378,11 +7562,15 @@
         {
           "date": "2026-12-29",
           "stars": 60997
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 61062
         }
       ]
     },
     "htdt/godogen": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -7535,11 +7723,15 @@
         {
           "date": "2026-12-29",
           "stars": 7960
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7968
         }
       ]
     },
     "jakeschincariol/replica-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -7692,11 +7884,15 @@
         {
           "date": "2026-12-29",
           "stars": 13193
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 13260
         }
       ]
     },
     "jakubkrehel/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -7849,11 +8045,15 @@
         {
           "date": "2026-12-29",
           "stars": 14712
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 14742
         }
       ]
     },
     "janestreet/agent_skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8006,11 +8206,15 @@
         {
           "date": "2026-12-29",
           "stars": 22121
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 22227
         }
       ]
     },
     "jeffallan/claude-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8163,11 +8367,15 @@
         {
           "date": "2026-12-29",
           "stars": 12835
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 12844
         }
       ]
     },
     "jimliu/baoyu-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8320,11 +8528,15 @@
         {
           "date": "2026-12-29",
           "stars": 28807
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 28828
         }
       ]
     },
     "jnmetacode/superpowers-zh": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8477,11 +8689,15 @@
         {
           "date": "2026-12-29",
           "stars": 8783
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 8790
         }
       ]
     },
     "kkkkhazix/khazix-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8634,11 +8850,15 @@
         {
           "date": "2026-12-29",
           "stars": 24915
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 24959
         }
       ]
     },
     "lennney/stop-that-shit": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8791,11 +9011,15 @@
         {
           "date": "2026-12-29",
           "stars": 4288
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4290
         }
       ]
     },
     "leonxlnx/taste-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -8948,11 +9172,15 @@
         {
           "date": "2026-12-29",
           "stars": 134687
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 135076
         }
       ]
     },
     "libukai/awesome-agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -9105,11 +9333,15 @@
         {
           "date": "2026-12-29",
           "stars": 5262
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 5262
         }
       ]
     },
     "majidmanzarpour/threejs-game-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -9262,11 +9494,15 @@
         {
           "date": "2026-12-29",
           "stars": 4082
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4102
         }
       ]
     },
     "markdown-viewer/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -9419,11 +9655,15 @@
         {
           "date": "2026-12-29",
           "stars": 3445
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3444
         }
       ]
     },
     "mattpocock/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -9576,11 +9816,15 @@
         {
           "date": "2026-12-29",
           "stars": 359627
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 361024
         }
       ]
     },
     "mengto/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -9733,11 +9977,15 @@
         {
           "date": "2026-12-29",
           "stars": 14527
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 14633
         }
       ]
     },
     "microsoft/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -9890,11 +10138,15 @@
         {
           "date": "2026-12-29",
           "stars": 3388
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3393
         }
       ]
     },
     "multica-ai/andrej-karpathy-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10047,11 +10299,15 @@
         {
           "date": "2026-12-29",
           "stars": 243716
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 243963
         }
       ]
     },
     "muratcankoylan/agent-skills-for-context-engineering": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10204,11 +10460,15 @@
         {
           "date": "2026-12-29",
           "stars": 18592
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 18595
         }
       ]
     },
     "nateherkai/scroll-craft": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10361,11 +10621,15 @@
         {
           "date": "2026-12-29",
           "stars": 6788
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 6803
         }
       ]
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10518,11 +10782,15 @@
         {
           "date": "2026-12-29",
           "stars": 174990
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 175892
         }
       ]
     },
     "ningzimu/codex-ppt-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10675,11 +10943,15 @@
         {
           "date": "2026-12-29",
           "stars": 8733
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 8743
         }
       ]
     },
     "nvidia/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10832,11 +11104,15 @@
         {
           "date": "2026-12-29",
           "stars": 4655
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4667
         }
       ]
     },
     "obra/superpowers": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -10989,11 +11265,15 @@
         {
           "date": "2026-12-29",
           "stars": 345150
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 345637
         }
       ]
     },
     "oil-oil/oil-ui": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -11146,11 +11426,15 @@
         {
           "date": "2026-12-29",
           "stars": 4942
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4958
         }
       ]
     },
     "op7418/guizang-ppt-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -11303,11 +11587,15 @@
         {
           "date": "2026-12-29",
           "stars": 31842
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 31883
         }
       ]
     },
     "openai/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -11460,11 +11748,15 @@
         {
           "date": "2026-12-29",
           "stars": 30874
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 30900
         }
       ]
     },
     "orchestra-research/ai-research-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -11617,6 +11909,10 @@
         {
           "date": "2026-12-29",
           "stars": 15513
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 15532
         }
       ]
     },
@@ -11710,7 +12006,7 @@
       ]
     },
     "plannotator/effective-html": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -11863,11 +12159,15 @@
         {
           "date": "2026-12-29",
           "stars": 4518
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4532
         }
       ]
     },
     "plugin87/ux-ui-agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12020,11 +12320,15 @@
         {
           "date": "2026-12-29",
           "stars": 3380
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3382
         }
       ]
     },
     "remotion-dev/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12177,11 +12481,15 @@
         {
           "date": "2026-12-29",
           "stars": 10523
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 10590
         }
       ]
     },
     "rohitg00/awesome-claude-code-toolkit": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12334,11 +12642,15 @@
         {
           "date": "2026-12-29",
           "stars": 2947
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2954
         }
       ]
     },
     "samber/cc-skills-golang": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12491,11 +12803,15 @@
         {
           "date": "2026-12-29",
           "stars": 4217
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4222
         }
       ]
     },
     "sickn33/agentic-awesome-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12648,11 +12964,15 @@
         {
           "date": "2026-12-29",
           "stars": 55796
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 55922
         }
       ]
     },
     "supabase/agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12805,11 +13125,15 @@
         {
           "date": "2026-12-29",
           "stars": 3304
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3313
         }
       ]
     },
     "sybil-solutions/inference-optimisation-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -12962,11 +13286,15 @@
         {
           "date": "2026-12-29",
           "stars": 3893
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3902
         }
       ]
     },
     "tech-leads-club/agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -13119,11 +13447,15 @@
         {
           "date": "2026-12-29",
           "stars": 7327
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7330
         }
       ]
     },
     "travisvn/awesome-claude-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -13276,11 +13608,15 @@
         {
           "date": "2026-12-29",
           "stars": 16224
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 16233
         }
       ]
     },
     "tt-a1i/archify": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -13433,11 +13769,15 @@
         {
           "date": "2026-12-29",
           "stars": 115084
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 115477
         }
       ]
     },
     "tw93/kami": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -13590,11 +13930,15 @@
         {
           "date": "2026-12-29",
           "stars": 12908
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 13232
         }
       ]
     },
     "tw93/waza": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -13747,11 +14091,15 @@
         {
           "date": "2026-12-29",
           "stars": 7778
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7793
         }
       ]
     },
     "twostraws/swift-agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -13904,11 +14252,15 @@
         {
           "date": "2026-12-29",
           "stars": 3174
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3180
         }
       ]
     },
     "typesafe-ai/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -14061,11 +14413,15 @@
         {
           "date": "2026-12-29",
           "stars": 2956
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2958
         }
       ]
     },
     "vercel-labs/agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -14218,11 +14574,15 @@
         {
           "date": "2026-12-29",
           "stars": 36490
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 36527
         }
       ]
     },
     "vinvcn/mattpocock-skills-zh-cn": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -14375,11 +14735,15 @@
         {
           "date": "2026-12-29",
           "stars": 6985
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7046
         }
       ]
     },
     "voltagent/awesome-agent-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -14532,11 +14896,15 @@
         {
           "date": "2026-12-29",
           "stars": 38678
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 38713
         }
       ]
     },
     "vuejs-ai/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -14689,11 +15057,15 @@
         {
           "date": "2026-12-29",
           "stars": 3491
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3501
         }
       ]
     },
     "wshobson/agents": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -14846,11 +15218,15 @@
         {
           "date": "2026-12-29",
           "stars": 44228
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 44265
         }
       ]
     },
     "xianyu110/awesome-openclaw-tutorial": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-22",
@@ -15003,11 +15379,15 @@
         {
           "date": "2026-12-29",
           "stars": 4582
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4583
         }
       ]
     },
     "trystan-sa/product-engineer-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-23",
@@ -15156,11 +15536,15 @@
         {
           "date": "2026-12-29",
           "stars": 2094
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2094
         }
       ]
     },
     "ericjujianzou/rederive": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-24",
@@ -15305,11 +15689,15 @@
         {
           "date": "2026-12-29",
           "stars": 2791
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2802
         }
       ]
     },
     "jtydhr88/screenwriting-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-24",
@@ -15454,6 +15842,10 @@
         {
           "date": "2026-12-29",
           "stars": 2440
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2450
         }
       ]
     },
@@ -15535,7 +15927,7 @@
       ]
     },
     "xixu-me/apds": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-25",
@@ -15624,11 +16016,15 @@
         {
           "date": "2026-12-29",
           "stars": 4764
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4764
         }
       ]
     },
     "dickwu/apple-design-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-26",
@@ -15765,6 +16161,10 @@
         {
           "date": "2026-12-29",
           "stars": 10108
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 10290
         }
       ]
     },
@@ -15830,7 +16230,7 @@
       ]
     },
     "vibe-motion/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-28",
@@ -15959,6 +16359,10 @@
         {
           "date": "2026-12-29",
           "stars": 3156
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 3175
         }
       ]
     },
@@ -16020,7 +16424,7 @@
       ]
     },
     "deadinternetstudios/100x-engineer-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-29",
@@ -16145,11 +16549,15 @@
         {
           "date": "2026-12-29",
           "stars": 11474
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 12247
         }
       ]
     },
     "hanzohanzhe/grandet": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-30",
@@ -16270,6 +16678,10 @@
         {
           "date": "2026-12-29",
           "stars": 2183
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2206
         }
       ]
     },
@@ -16327,7 +16739,7 @@
       ]
     },
     "xiaoyecodes/code-animation-prompts": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-11-30",
@@ -16448,11 +16860,15 @@
         {
           "date": "2026-12-29",
           "stars": 2234
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2248
         }
       ]
     },
     "erkamyaman/unslop-anything": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-02",
@@ -16565,6 +16981,10 @@
         {
           "date": "2026-12-29",
           "stars": 5377
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 5402
         }
       ]
     },
@@ -16614,7 +17034,7 @@
       ]
     },
     "juliobsz/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-02",
@@ -16727,6 +17147,10 @@
         {
           "date": "2026-12-29",
           "stars": 2124
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2127
         }
       ]
     },
@@ -16772,7 +17196,7 @@
       ]
     },
     "kubai087/kubai-icons": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-03",
@@ -16881,6 +17305,10 @@
         {
           "date": "2026-12-29",
           "stars": 2456
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2486
         }
       ]
     },
@@ -17030,7 +17458,7 @@
       ]
     },
     "andrew-babo/muse4ai": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-09",
@@ -17115,6 +17543,10 @@
         {
           "date": "2026-12-29",
           "stars": 2926
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2943
         }
       ]
     },
@@ -17211,7 +17643,7 @@
       ]
     },
     "gulucaptain/best-paper-writing-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-14",
@@ -17276,11 +17708,15 @@
         {
           "date": "2026-12-29",
           "stars": 2173
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2185
         }
       ]
     },
     "voltagent/claude-code-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-14",
@@ -17345,11 +17781,15 @@
         {
           "date": "2026-12-29",
           "stars": 38678
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 38713
         }
       ]
     },
     "forcedotcom/sf-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-17",
@@ -17402,11 +17842,15 @@
         {
           "date": "2026-12-29",
           "stars": 1799
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1802
         }
       ]
     },
     "scrolltide/ai-studio-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-21",
@@ -17443,11 +17887,15 @@
         {
           "date": "2026-12-29",
           "stars": 2185
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 2235
         }
       ]
     },
     "niazmorshed2007/reanimate": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-23",
@@ -17476,11 +17924,15 @@
         {
           "date": "2026-12-29",
           "stars": 4455
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4495
         }
       ]
     },
     "tubelabhq/youtube-research-skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-23",
@@ -17509,11 +17961,15 @@
         {
           "date": "2026-12-29",
           "stars": 1858
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1869
         }
       ]
     },
     "0x0funky/agent-sprite-forge": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-25",
@@ -17534,11 +17990,15 @@
         {
           "date": "2026-12-29",
           "stars": 11251
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 13334
         }
       ]
     },
     "abdiraimov-otabek/dashboard-design-skill": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-25",
@@ -17559,11 +18019,15 @@
         {
           "date": "2026-12-29",
           "stars": 1732
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 1739
         }
       ]
     },
     "wondelai/skills": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-25",
@@ -17584,15 +18048,32 @@
         {
           "date": "2026-12-29",
           "stars": 4515
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 4664
         }
       ]
     },
     "conorbronsdon/avoid-ai-writing": {
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "points": [
         {
           "date": "2026-12-29",
           "stars": 7095
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 7108
+        }
+      ]
+    },
+    "fournarin/claymation": {
+      "last_seen": "2026-12-30",
+      "points": [
+        {
+          "date": "2026-12-30",
+          "stars": 1909
         }
       ]
     }

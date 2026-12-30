@@ -1,5 +1,28 @@
 [
   {
+    "run_at": "2026-12-30T11:15:35+08:00",
+    "run_date": "2026-12-30",
+    "total_skills": 119,
+    "new_today": 1,
+    "updated_today": 110,
+    "removed_today": 0,
+    "new_items": [
+      {
+        "id": "fournarin/claymation",
+        "name": "claymation",
+        "categories": [
+          "Development"
+        ],
+        "stars": 1909,
+        "source": "https://github.com/fournarin/claymation",
+        "download": "https://github.com/fournarin/claymation/archive/refs/heads/main.zip",
+        "link": "https://github.com/fournarin/claymation",
+        "install_command": "git clone https://github.com/fournarin/claymation.git",
+        "reason": "Current stars: 1,909, below 2,000, but 1,862 new stars in the last 7 days, 1,908 new stars in the last 30 days (counted through 2027-01-02), which meets the fast-growth bar. Summary: Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a sk…"
+      }
+    ]
+  },
+  {
     "run_at": "2026-12-29T12:33:39+08:00",
     "run_date": "2026-12-29",
     "total_skills": 118,
