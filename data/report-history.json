@@ -1,5 +1,14 @@
 [
   {
+    "run_at": "2026-12-31T11:25:59+08:00",
+    "run_date": "2026-12-31",
+    "total_skills": 119,
+    "new_today": 0,
+    "updated_today": 112,
+    "removed_today": 0,
+    "new_items": []
+  },
+  {
     "run_at": "2026-12-30T11:15:35+08:00",
     "run_date": "2026-12-30",
     "total_skills": 119,
